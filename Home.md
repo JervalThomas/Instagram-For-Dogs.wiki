@@ -11,7 +11,9 @@ Press command + spacebar, then search terminal. Open the terminal then copy this
 ## 2. Install Java and JavaJDK
 Copy this command "brew install --cask adoptopenjdk" and paste it in the terminal. Press enter and wait for the installation to complete. To if you successfully completed the install, copy this command "java --version" and you should see a similar output:
 openjdk 17.0.6 2023-01-17
+
 OpenJDK Runtime Environment Temurin-17.0.6+10 (build 17.0.6+10)
+
 OpenJDK 64-Bit Server VM Temurin-17.0.6+10 (build 17.0.6+10, mixed mode)
 
 ## 3. Install Maven
