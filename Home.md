@@ -106,7 +106,7 @@ OS name: "mac os x", version: "14.0", arch: "aarch64", family: "mac"
 
 ***
 
-## 5. INSTALL VS CODE EXTENSIONS
+# 5. INSTALL VS CODE EXTENSIONS
 
 ### Open vs code, for Windows users press "CTRL + SHIFT + X", for M
 AC users press "COMANND + SHIFT + X". This would open VS Code extensions, in here firstly search "CodeRunner" extension and press install.
