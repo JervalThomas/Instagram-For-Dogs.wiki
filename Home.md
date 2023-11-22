@@ -8,7 +8,13 @@ Use this link to download git based on your current OS: https://git-scm.com/down
 ## 1. Install homebrew 
 Press command + spacebar, then search terminal. Open the terminal then copy this command: /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" in the terminal and hit enter. You would have to enter the password you use to login to your computer,NB. as you type your password it will not be visible on screen. Press enter and wait for the installation to complete. To ensure homebrew is installed correctly, enter this command "brew -v" in terminal, press Enter you should see an output similar to this "Homebrew 4.1.21".
 
-## 2. Install Maven
+## 2. Install Java and JavaJDK
+Copy this command "brew install --cask adoptopenjdk" and paste it in the terminal. Press enter and wait for the installation to complete. To if you successfully completed the install, copy this command "java --version" and you should see a similar output:
+openjdk 17.0.6 2023-01-17
+OpenJDK Runtime Environment Temurin-17.0.6+10 (build 17.0.6+10)
+OpenJDK 64-Bit Server VM Temurin-17.0.6+10 (build 17.0.6+10, mixed mode)
+
+## 3. Install Maven
 In the terminal, enter this command: "brew install maven" and press Enter. When the installation is completed, to know if it was correctly installed, enter this command in the terminal: "mvn --version". You should see a similar outout to this " Apache Maven 3.9.5 (57804ffe001d7215b5e7bcb531cf83df38f93546)
 Maven home: /opt/homebrew/Cellar/maven/3.9.5/libexec
 Java version: 21.0.1, vendor: Homebrew, runtime: /opt/homebrew/Cellar/openjdk/21.0.1/libexec/openjdk.jdk/Contents/Home
