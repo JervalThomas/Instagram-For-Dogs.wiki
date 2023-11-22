@@ -22,7 +22,7 @@ Java version: 21.0.1, vendor: Homebrew, runtime: /opt/homebrew/Cellar/openjdk/21
 Default locale: en_US, platform encoding: UTF-8
 OS name: "mac os x", version: "14.0", arch: "aarch64", family: "mac" 
 
-# 5 INSTALL VS CODE EXTENSIONS
+## 5 INSTALL VS CODE EXTENSIONS
 Open vs code, for Windows users press "CTRL + SHIFT + X", for M
 AC users press "COMANND + SHIFT + X". This would open VS Code extensions, in here firstly search "CodeRunner" extension and press install.
 <img width="1160" alt="Screenshot 2023-11-22 at 11 07 05 AM" src="https://github.com/JervalThomas/Instagram-For-Dogs/assets/128245527/c2bae99e-e3a4-4b4f-b697-47f0350c975d">
