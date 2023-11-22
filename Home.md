@@ -31,6 +31,6 @@ AC users press "COMANND + SHIFT + X". This would open VS Code extensions, in her
 ### Secondly, search "Extensions Pack for java" and press install.
 <img width="1176" alt="Screenshot 2023-11-22 at 11 10 00 AM" src="https://github.com/JervalThomas/Instagram-For-Dogs/assets/128245527/4100607d-d817-4d2e-be71-7f8bae98fcb0">
 
-### Thirdly, close and reopen VS Code and move on to this page "Link" to see how to run the code and tests.
+### Thirdly, close and reopen VS Code and move on to this page "[Link](https://github.com/TeamVIIII/OOP2/wiki/Implementation#how-to-run)" to see how to run the code and tests.
 
 
